@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SuryaGrid Solar | Premium Solar EPC & Rooftop Solutions India</title>
+    <meta
+      name="description"
+      content="Premium solar rooftop, EPC, battery storage, water pump, street light, and maintenance solutions for homes, businesses, industries, and government projects in India."
+    />
+    <meta name="keywords" content="solar company India, rooftop solar, commercial solar EPC, MNRE solar, solar panels, solar savings calculator" />
+    <meta name="theme-color" content="#06162e" />
+    <meta property="og:title" content="SuryaGrid Solar | Premium Solar EPC & Rooftop Solutions" />
+    <meta property="og:description" content="A premium, conversion-focused solar website experience for residential, commercial, industrial, and government clients." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/images/solar-hero.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://example.com/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "SuryaGrid Solar",
+        "description": "Premium solar EPC, rooftop solar, solar products, and maintenance services for residential, commercial, industrial, and government projects.",
+        "areaServed": "India",
+        "telephone": "+91-98765-43210",
+        "priceRange": "$$",
+        "openingHours": "Mo-Sa 09:00-18:30",
+        "sameAs": ["https://www.linkedin.com/", "https://www.instagram.com/", "https://www.facebook.com/"],
+        "serviceType": ["Residential Solar", "Commercial Solar", "Industrial Solar", "Solar EPC", "Solar Maintenance"]
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-D3M0ETuz.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/motion-D5ubvLGe.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-BrFR47-8.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-DmmDQjaf.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
